@@ -21,7 +21,7 @@
                 "open_issues": 55,
                 "owner": "quasarframework",
                 "repo": "quasar",
-                "stars": 27194,
+                "stars": 27195,
                 "topics": [
                   "android",
                   "browser-extension",
@@ -62,7 +62,7 @@
                 "open_issues": 55,
                 "owner": "quasarframework",
                 "repo": "quasar",
-                "stars": 27194,
+                "stars": 27195,
                 "topics": [
                   "android",
                   "browser-extension",
@@ -583,11 +583,11 @@
                     "id": 23088740,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T07:09:45Z",
+                    "last_commit": "2026-11-26T08:12:54Z",
                     "open_issues": 143,
                     "owner": "axios",
                     "repo": "axios",
-                    "stars": 109431,
+                    "stars": 109456,
                     "topics": [
                       "hacktoberfest",
                       "http-client",
@@ -851,7 +851,7 @@
                     "id": 243010177,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-25T04:27:49Z",
+                    "last_commit": "2026-11-26T05:36:32Z",
                     "open_issues": 48,
                     "owner": "freddy38510",
                     "repo": "quasar-app-extension-ssg",
@@ -1587,8 +1587,8 @@
             "id": 420741081,
             "language": "Java",
             "license": "MPL-2.0",
-            "last_commit": "2026-11-25T10:09:22Z",
-            "open_issues": 9,
+            "last_commit": "2026-11-26T06:05:32Z",
+            "open_issues": 7,
             "owner": "Cap-go",
             "repo": "capacitor-updater",
             "stars": 891,
@@ -1855,7 +1855,7 @@
             "open_issues": 4,
             "owner": "pratik227",
             "repo": "quasar-admin",
-            "stars": 864,
+            "stars": 865,
             "topics": [
               "vue",
               "vuejs"
@@ -2118,7 +2118,7 @@
             "open_issues": 4,
             "owner": "pratik227",
             "repo": "quasar-admin",
-            "stars": 864,
+            "stars": 865,
             "topics": [
               "vue",
               "vuejs"
@@ -2784,7 +2784,7 @@
             "open_issues": 208,
             "owner": "RoganDawes",
             "repo": "P4wnP1_aloa",
-            "stars": 4448,
+            "stars": 4449,
             "topics": []
           },
           "first_seen": "2026-08-28T13:31:58.112Z"
@@ -3320,8 +3320,8 @@
             "id": 199357548,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-25T10:17:28Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-26T05:49:12Z",
+            "open_issues": 5,
             "owner": "collective-change",
             "repo": "mipa",
             "stars": 5,
@@ -3500,13 +3500,13 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "A blockchain explorer, post viewer and general toolkit for the Hive blockchain",
+            "description": "An open-source Hive block explorer, wallet and creator toolkit — live at hive.ausbit.dev",
             "homepage": "https://hive.ausbit.dev",
             "id": 251264355,
             "language": "Vue",
             "license": "Unlicense",
-            "last_commit": "2026-11-25T09:05:48Z",
-            "open_issues": 5,
+            "last_commit": "2026-11-26T09:30:51Z",
+            "open_issues": 10,
             "owner": "ausbitbank",
             "repo": "hive.ausbit.dev-src",
             "stars": 13,
@@ -3516,7 +3516,14 @@
               "dapp",
               "decentralized",
               "explorer",
-              "hive"
+              "hive",
+              "hive-engine",
+              "lightning",
+              "magi",
+              "pwa",
+              "quasar",
+              "vue",
+              "wallet"
             ]
           },
           "first_seen": "2026-08-28T13:31:58.112Z"
@@ -3581,7 +3588,7 @@
             "id": 762213939,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-10-26T11:58:53Z",
+            "last_commit": "2026-11-25T19:41:04Z",
             "open_issues": 3,
             "owner": "simsustech",
             "repo": "slimfact",
@@ -3673,7 +3680,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T10:41:07.910Z",
+    "last_updated": "2026-11-26T10:11:47.052Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎉 A list of awesome things related to Quasar",
